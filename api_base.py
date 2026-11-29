@@ -8,10 +8,10 @@ class Vits:
     poeng: str
 
 class ApiBase(ABC):
-    def __init__(self, url: str, params=None, headers=None):
-
-
-    def getrequest(self) -> dict:
+        def __init__(self, url: str, params=None, headers=None):
+        self.url = url
+        self.params = params
+        self.headers = headers
         try:
             svar = requests.get(self.url, params=self.params, headers=self.headers, timeout=10)
             svar.raise_for_status()
