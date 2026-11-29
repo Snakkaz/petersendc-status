@@ -8,10 +8,12 @@ class Vits:
     poeng: str
 
 class ApiBase(ABC):
-        def __init__(self, url: str, params=None, headers=None):
+    def __init__(self, url: str, params=None, headers=None):
         self.url = url
         self.params = params
         self.headers = headers
+
+    def getrequest(self) -> dict:
         try:
             svar = requests.get(self.url, params=self.params, headers=self.headers, timeout=10)
             svar.raise_for_status()
@@ -34,4 +36,4 @@ if __name__ == "__main__":
     api = VitseApi("https://v2.jokeapi.dev/joke/Any?type=twopart&safe-mode")
     vits = api.getresults()
     print(vits.oppsett)
-    print(vits.poeng)   
+    print(vits.poeng)
