@@ -345,12 +345,3 @@ VS Code Copilot foreslo enkelte kodelinjer. Disse ble gjennomgått og vurdert f�
 Teksten under «Endringer» ble formulert med hjelp fra NEMI.
 
 Fikk også hjelp med strukrur og komme igang hvordan jeg skriver denne ReadMe filen^^
-
-
-### Prompter brukt under utviklingen
-
-1. «da er jeg på pcen Nemi det som er viktig nå er at du hjelper meg å levere oppgaven arbeidskrav 1 og 2 sammen nå»
-2. «bare gi meg hele koden jeg skal lime inn vi går gjennom 13 des da skal de fremføres»
-3. «kan du vær så snill og fylle det ut for meg så jeg kan levere det nå»
-
-KI har fungert som et støtteverktøy. Målet har vært å forstå hvordan koden fungerer og kunne forklare løsningene selv under fremføringen
